@@ -1,0 +1,266 @@
+/* CONTACT SECTION */
+
+.contact {
+    min-height: 65vh;
+    padding: 80px 12%;
+    background-color: #0f172a;
+    color: #f8fafc;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* HEADING */
+
+.contact h3 {
+    font-size: 17px;
+    font-weight: 500;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.contact>h2 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.contact>h2::after {
+    content: "";
+    width: 65px;
+    height: 4px;
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 10px;
+}
+
+/* CONTACT DETAILS */
+
+.contact-details {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+/* CONTACT INFORMATION */
+
+.contacts {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.contacts>div {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 18px;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+
+    transition: 0.3s ease;
+}
+
+.contacts>div:hover {
+    transform: translateY(-4px);
+    border-color: #38bdf8;
+    box-shadow: 0 5px 20px rgba(56, 189, 248, 0.12);
+}
+
+/* ICONS */
+
+.contacts span {
+    min-width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 50%;
+
+    font-size: 22px;
+    color: #38bdf8;
+}
+
+/* CONTACT TEXT */
+
+.contacts p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #94a3b8;
+    margin: 0;
+    word-break: break-word;
+}
+
+.contacts a {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.contacts a:hover {
+    color: #38bdf8;
+}
+
+/* LET'S CONNECT */
+
+.send-email {
+    flex: 1;
+    padding: 35px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 18px;
+
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+
+/* CONNECT HEADING */
+
+.send-email h2 {
+    font-size: 30px;
+    font-weight: 800;
+    margin: 0;
+
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* CONNECT DESCRIPTION */
+
+.send-email p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #94a3b8;
+    margin: 0;
+}
+
+/* BUTTON */
+
+.send-email a {
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.send-email button {
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    color: #0f172a;
+
+    padding: 13px 30px;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.send-email button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(56, 189, 248, 0.25);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .contact {
+        padding: 65px 7%;
+    }
+
+    .contact-details {
+        gap: 25px;
+    }
+
+    .send-email {
+        padding: 25px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .contact-details {
+        flex-direction: column;
+    }
+
+    .contacts {
+        width: 100%;
+    }
+
+    .send-email {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .contact>h2 {
+        font-size: 34px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .contact {
+        padding: 55px 6%;
+    }
+
+    .contact>h2 {
+        font-size: 30px;
+    }
+
+    .contact h3 {
+        font-size: 15px;
+    }
+
+    .contacts>div {
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .contacts span {
+        min-width: 40px;
+        height: 40px;
+        font-size: 19px;
+    }
+
+    .contacts p {
+        font-size: 13px;
+    }
+
+    .send-email {
+        padding: 22px;
+    }
+
+    .send-email h2 {
+        font-size: 25px;
+    }
+
+    .send-email p {
+        font-size: 14px;
+    }
+
+}

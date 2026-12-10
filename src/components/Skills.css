@@ -1,0 +1,180 @@
+/* MAIN SKILLS SECTION */
+
+.skills {
+    min-height: 100vh;
+    padding: 80px 10%;
+    background-color: #0f172a;
+    color: #f8fafc;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* SECTION HEADINGS */
+
+.skills h3 {
+    font-size: 27px;
+    font-weight: 700;
+    margin: 55px 0 30px;
+    display: inline-block;
+    position: relative;
+}
+
+.skills h3:first-child {
+    margin-top: 0;
+}
+
+.skills h3::after {
+    content: "";
+    position: absolute;
+    width: 45px;
+    height: 3px;
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 10px;
+}
+
+/* COMMON SKILL CONTAINERS */
+
+.programming-languages,
+.framework,
+.tools,
+.other-skills {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* COMMON SKILL CARDS */
+
+.programming-languages>div,
+.framework>div,
+.tools>div,
+.other-skills>div {
+    width: 150px;
+    min-height: 135px;
+    padding: 20px 10px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+
+    transition: all 0.3s ease;
+}
+
+/* ICONS */
+
+.programming-languages span,
+.framework span,
+.tools span,
+.other-skills span {
+    font-size: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #38bdf8;
+    transition: 0.3s ease;
+}
+
+/* SKILL NAMES */
+
+.programming-languages h4,
+.framework h4,
+.tools h4,
+.other-skills h4 {
+    color: #cbd5e1;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* CARD HOVER EFFECT */
+
+.programming-languages>div:hover,
+.framework>div:hover,
+.tools>div:hover,
+.other-skills>div:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    background-color: #26364d;
+    box-shadow: 0 8px 25px rgba(56, 189, 248, 0.12);
+}
+
+.programming-languages>div:hover span,
+.framework>div:hover span,
+.tools>div:hover span,
+.other-skills>div:hover span {
+    color: #818cf8;
+    transform: scale(1.15);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .skills {
+        padding: 65px 5%;
+    }
+
+    .skills h3 {
+        font-size: 23px;
+    }
+
+    .programming-languages,
+    .framework,
+    .tools,
+    .other-skills {
+        gap: 15px;
+    }
+
+    .programming-languages>div,
+    .framework>div,
+    .tools>div,
+    .other-skills>div {
+        width: 125px;
+        min-height: 120px;
+    }
+
+    .programming-languages span,
+    .framework span,
+    .tools span,
+    .other-skills span {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .skills {
+        padding: 50px 4%;
+    }
+
+    .skills h3 {
+        font-size: 21px;
+    }
+
+    .programming-languages>div,
+    .framework>div,
+    .tools>div,
+    .other-skills>div {
+        width: calc(50% - 10px);
+        min-height: 115px;
+    }
+
+    .programming-languages h4,
+    .framework h4,
+    .tools h4,
+    .other-skills h4 {
+        font-size: 13px;
+    }
+}
